@@ -1,0 +1,468 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* style for navbar container */
+.navbar {
+
+  background-color: #1b1b1b; 
+  padding: 
+  text-align;
+  text-transform: uppercase;
+  
+}
+.cover-image
+{
+width: 100%;
+height: auto;
+}
+
+/* style for navbar links */
+.navbar a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+   font-size: 1.1em;
+   font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 10%;
+    transition: background-color 0.3s ease;
+    font-family: 'Basebal-Club-Solid', sans-serif;
+
+}
+
+
+/* hover effect */
+.navbar a:hover {
+  
+  color: rgb(194, 168, 173);
+}
+
+/* About Us Section */
+.about-us {
+    position: relative;
+    text-align: center;
+    color: rgb(255, 97, 97);
+}
+.site-name-overlay {
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(44, 62, 80, 0.7);
+    padding: 20px 40px;
+    border-radius: 10px;
+    color: aliceblue;
+}
+.products-promo {
+    margin: 10px 0;
+    display: flex;
+    justify-content: left;
+    margin-left: 10px;
+}
+
+.promo-image-container {
+    position: relative;
+    width: 100%;
+}
+.promo-image-container img {
+   
+  width: 33%;
+  height: 600px;
+    border-radius: 20px;
+
+}
+.promo-text {
+    position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+   
+}
+
+.promo-text h2 {
+    font-size: 2.5em;
+    margin-bottom: 15px;
+
+}
+
+.btn {
+    background-color: #3d8db6;
+    color: white;
+    padding: 15px 35px;
+    font-size: 1.2em;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #2d4069;
+}
+.footers
+{
+background-attachment: fixed;
+background: fixed;
+background-color: black;
+padding: auto;
+color: white;
+
+
+
+}
+.Explore
+{
+top: 50%;
+}
+
+ .product-section {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .product-section h1 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #000000;
+        }
+
+        .products-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        .product-card {
+            background-color: #2c2626;
+            border-radius: 15px;
+            overflow: hidden;
+            width: 300px;
+            color: white;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: scale(1.05);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 25px;
+            text-align: center;
+        }
+
+        .product-info h3 {
+            margin-bottom: 15px;
+        }
+
+        .product-info p {
+            margin-bottom: 15px;
+            color: #ccc;
+        }
+
+        .btn {
+            background-color: #2980b9;
+            color: white;
+            padding: 10px 25px;
+            text-decoration: none;
+            border-radius: 20px;
+            display: inline-block;
+            transition: background-color 0.4s ease;
+        }
+
+        .btn:hover {
+            background-color: #89bbdd;
+        }
+      body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* style for navbar container */
+.navbar {
+
+  background-color: #1b1b1b; /* dark background */
+  padding: 12px; 
+  text-align: center;
+  text-transform: uppercase;
+  
+}
+
+/* style for navbar links */
+.navbar a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+   font-size: 1.1em;
+   font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 10%;
+    transition: background-color 0.3s ease;
+    font-family: 'Basebal-Club-Solid', sans-serif;
+
+}
+
+/* hover effect */
+.navbar a:hover {
+  
+  color: rgb(194, 168, 173);
+}
+
+/* About Us Section */
+.about-us {
+    position: relative;
+    text-align: center;
+    color: rgb(255, 97, 97);
+}
+.site-name-overlay {
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(44, 62, 80, 0.7);
+    padding: 20px 40px;
+    border-radius: 10px;
+    color: aliceblue;
+}
+.products-promo {
+    margin: 10px 0;
+    display: flex;
+    justify-content: left;
+    margin-left: 10px;
+}
+
+.promo-image-container {
+    position: relative;
+    width: 100%;
+}
+.promo-image-container img {
+   
+  width: 33%;
+  height: 600px;
+    border-radius: 20px;
+
+}
+.promo-text {
+    position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+   
+}
+
+.promo-text h2 {
+    font-size: 2.5em;
+    margin-bottom: 15px;
+
+}
+
+.btn {
+    background-color: #3d8db6;
+    color: white;
+    padding: 15px 35px;
+    font-size: 1.2em;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #2d4069;
+}
+.footers
+{
+background-attachment: fixed;
+background: fixed;
+background-color: black;
+padding: auto;
+color: white;
+
+
+
+}
+.Explore
+{
+top: 50%;
+}
+
+ .product-section {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .product-section h1 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #000000;
+        }
+
+        .products-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        .product-card {
+            background-color: #2c2626;
+            border-radius: 15px;
+            overflow: hidden;
+            width: 300px;
+            color: white;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: scale(1.05);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 25px;
+            text-align: center;
+        }
+
+        .product-info h3 {
+            margin-bottom: 15px;
+        }
+
+        .product-info p {
+            margin-bottom: 15px;
+            color: #ccc;
+        }
+
+        .btn {
+            background-color: #2980b9;
+            color: white;
+            padding: 10px 25px;
+            text-decoration: none;
+            border-radius: 20px;
+            display: inline-block;
+            transition: background-color 0.4s ease;
+        }
+
+        .btn:hover {
+            background-color: #89bbdd;
+        }
+      .footers {
+    position: relative; /* Enables absolute positioning inside */
+    background-color: #0f5c54;
+    color: white;
+    padding: 8px;
+}
+
+.social-container {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.pic {
+    height: 30px;
+    width: 30px;
+    object-fit: contain;
+}
+    .contact-box {
+      background-color: #f4f4f4;
+      padding: 40px;
+      margin: 50px auto;
+      width: 80%;
+      max-width: 600px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+
+    .contact-box h2 {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .contact-box p {
+      font-size: 1.1em;
+      line-height: 1.6;
+    }
+    .chat-container {
+  margin: 50px auto;
+  width: 400px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  overflow: hidden;
+}
+.chat-box {
+  height: 400px;
+  padding: 15px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+.input-area {
+  display: flex;
+  border-top: 1px solid #ccc;
+}
+.input-area input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+.input-area button {
+  padding: 10px 15px;
+  border: none;
+  background: #007bff;
+  color: #fff;
+  cursor: pointer;
+}
+.user-message,
+.bot-message {
+  margin: 5px 0;
+  padding: 8px 12px;
+  border-radius: 10px;
+  max-width: 80%;
+}
+.user-message {
+  align-self: flex-end;
+  background: #dcf8c6;
+}
+.bot-message {
+  align-self: flex-start;
+  background: #e6e6e6;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
